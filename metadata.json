@@ -1,0 +1,6 @@
+{
+  "name": "0volG — Restaurant Menu & WhatsApp Ordering",
+  "description": "Digital restaurant menu for 0volG. Browse signature dishes, build your order, and send it directly via WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
